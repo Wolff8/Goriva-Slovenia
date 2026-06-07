@@ -1,0 +1,6 @@
+{
+  "name": "Slovenian Fuel Price Dashboard",
+  "description": "Live fuel price tracker for Slovenia with real-time updates, price predictions, and seamless GitHub integrations (data commits, gist exports, and workflow setups).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  
+  --color-border-subtle: #f0f0f0;
+  --color-bg-soft: #fafafa;
+  --color-brand-petrol: #1a1a1a; /* Changed from vibrant blue to minimalist slate/black */
+  --color-brand-mol: #7f7f7f;    /* Neutral grey instead of bright red */
+  --color-brand-shell: #cccccc;  /* Neutral light grey instead of yellow/red */
+  --color-brand-maxen: #a3a3a3;  /* Neutral dark grey instead of green */
+}
+
+/* Base resets & styling touches */
+body {
+  font-family: var(--font-sans);
+  background-color: #fafafa;
+  color: #1a1a1a;
+  min-height: 100vh;
+}
+
+/* Custom scrollbars - Minimalist thin lines */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e5e5e5;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #cccccc;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+.border-subtle {
+  border-color: #f0f0f0;
+}
+
+.bg-soft {
+  background-color: #fafafa;
+}
+
